@@ -1,5 +1,4 @@
-const API_KEY = 'd43951956d8b4eab9e3f6c2ab55807d9';
-const BASE_URL = 'https://api.football-data.org/v4';
+const BASE_URL = 'https://livescore-sadit2730.up.railway.app/api';
 
 let currentLeague = 'PL';
 let currentSection = 'matches';
