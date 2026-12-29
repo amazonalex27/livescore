@@ -49,7 +49,7 @@ async function fetchData(endpoint, maxRetries = 3) {
 
   let attempt = 0;
   while (attempt <= maxRetries) {
-    const res = await fetch(`${BASE_URL}${endpoint}`, { headers: { 'X-Auth-Token': API_KEY } });
+    const res = await fetch(`${BASE_URL}${endpoint}`);
     const delayMs = getThrottleDelayMs(res.headers, res.status);
     const remainingRaw = res.headers.get('x-requests-available-remaining') ?? res.headers.get('x-ratelimit-remaining');
 
