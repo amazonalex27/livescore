@@ -1,3 +1,7 @@
 {
-  "type": "module"
+  "name": "livescore-proxy",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
 }
